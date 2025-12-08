@@ -1,0 +1,113 @@
+.contanier{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+gap: 5px;
+padding: 2px;
+margin: 2;
+}
+
+ 
+.item{
+
+        background-color: #8f5822;
+    padding: 20px;
+    color: white;
+    padding: 2px;
+margin: 5px;
+    font-weight: bold;
+}
+
+@media (max-width: 767px) {
+  .contanier {
+    grid-template-columns: repeat(1,1fr);
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .contanier {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+
+@media (min-width: 1024px) {
+  .contanier {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+
+
+
+
+
+
+
+
+/*/     الهافر والترانزيشن /*/
+.button {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+   width: 250px;
+   height: 60px;
+
+   padding: 12px 25px;
+   background-color: #ff4d4d;
+   color: white;
+   font-size: 16px;
+   font-weight: 600;
+
+   border: none;
+   border-radius: 8px;
+   cursor: pointer;
+      transition: 0.5s  ease-in-out;
+
+}
+
+.button:hover { 
+   background-color: #000000;
+  /* transform: scale(1.2); يكبر 20% */
+  /* transform: rotate(45deg) ; */
+
+
+  /* transform: translate(120px, 20px); يمين 50 وفوق تحت 20 */
+}
+/*/       /*/
+
+
+
+
+
+
+
+
+
+
+.div{
+  font-size: 30px;
+  font-weight: bold;
+  padding: 20px;
+  background: #eee;
+  width: fit-content;
+}
+
+
+
+
+.div::before {
+  content: "🔥 ";       /* لازم content عشان يظهر */
+  color: red;
+  font-size: 25px;
+  transform: translateY(-50%);
+} 
+
+
+.div::after {
+  content: " ✔";        /* نص بيظهر بعد العنصر */
+  color: green;
+  font-size: 25px;
+}
